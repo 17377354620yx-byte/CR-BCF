@@ -1,0 +1,15 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Demo (Debug)",
+            "type": "process",
+            "command": "${config:cmake.cmakePath}",
+            "args": ["--build", "${workspaceFolder}/build", "--target", "Demo", "--config", "Debug"],
+            "options": {
+                "env": { "PATH": "D:/Study/mingw64/bin;${env:PATH}" }
+            },
+            "problemMatcher": "$gcc"
+        }
+    ]
+}

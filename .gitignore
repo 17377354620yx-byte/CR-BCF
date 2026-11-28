@@ -1,0 +1,12 @@
+# 编译产物
+build/
+build-msvc/
+*.obj
+*.exe
+*.lib
+*.a
+BCF-FEM/bin/
+BCF-FEM/lib/
+
+# 仿真输出数据
+research_v2/out/

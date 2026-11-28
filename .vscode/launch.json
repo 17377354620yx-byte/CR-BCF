@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Demo (GDB)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/BCF-FEM/bin/Demo.exe",
+            "args": ["${workspaceFolder}/build/Demo-data"],
+            "cwd": "${workspaceFolder}",
+            "MIMode": "gdb",
+            "miDebuggerPath": "D:/Study/mingw64/bin/gdb.exe",
+            "environment": [
+                { "name": "PATH", "value": "D:/Study/mingw64/bin;${env:PATH}" }
+            ],
+            "preLaunchTask": "Build Demo (Debug)"
+        }
+    ]
+}

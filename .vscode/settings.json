@@ -1,0 +1,12 @@
+{
+    "cmake.sourceDirectory": "${workspaceFolder}/BCF-FEM",
+    "cmake.buildDirectory": "${workspaceFolder}/build",
+    "cmake.cmakePath": "D:/Study/VisualStudio/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/cmake.exe",
+    "C_Cpp.default.compilerPath": "D:/Study/mingw64/bin/g++.exe",
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/BCF-FEM/include",
+        "${workspaceFolder}/BCF-FEM/eigen-eigen-323c052e1731"
+    ],
+    "python-envs.defaultEnvManager": "ms-python.python:conda",
+    "python-envs.defaultPackageManager": "ms-python.python:conda"
+}
